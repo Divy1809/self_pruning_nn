@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+
+# Large files
+*.tar.gz
+
+# Images
+*.png
+
+# OS
+.DS_Store
